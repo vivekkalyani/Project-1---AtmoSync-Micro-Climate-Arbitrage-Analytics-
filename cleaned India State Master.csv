@@ -1,0 +1,37 @@
+,STATE_CODE,STATE,REP_CITY,LATITUDE,LONGITUDE,ELEVATION_M,ANNUAL_MEAN_TEMP ,TEMP_AMPLITUDE,PEAK_TEMP_DOY,TARGET_RAIN,MONSOON_TYPE,HUMIDITY, AVG_DEMAND,AQI,REGION,CLIMATE_ZONE
+0,AP,Andhra Pradesh,Amaravati,16.51,80.52,30,28.5,5.0,135,940,sw,68,9500,85,Southern,Tropical Peninsular
+1,AR,Arunachal Pradesh,Itanagar,27.08,93.61,440,20.0,7.0,200,2800,ne,80,200,45,North-Eastern,Himalayan
+2,AS,Assam,Dispur,26.14,91.79,55,24.5,7.0,205,2300,ne,80,2500,90,North-Eastern,NE Humid
+3,BR,Bihar,Patna,25.59,85.14,53,26.0,9.0,150,1100,sw,68,6500,150,Eastern,Composite Plains
+4,CG,Chhattisgarh,Raipur,21.25,81.63,298,27.0,8.5,140,1300,sw,62,5500,100,Western,Central Plateau
+5,GA,Goa,Panaji,15.5,73.83,7,27.5,2.5,125,3000,wc,78,700,55,Western,Tropical Coastal
+6,GJ,Gujarat,Gandhinagar,23.22,72.65,81,27.5,8.0,145,800,sw,58,18000,110,Western,Hot Arid/Semi-arid
+7,HR,Haryana,Gurugram,28.46,77.03,217,25.0,11.0,160,600,sw,55,10000,190,Northern,Composite Plains
+8,HP,Himachal Pradesh,Shimla,31.1,77.17,2200,13.5,8.0,175,1500,nw,65,2000,55,Northern,Himalayan
+9,JH,Jharkhand,Ranchi,23.34,85.31,651,24.5,8.0,145,1400,sw,65,3000,100,Eastern,Central Plateau
+10,KA,Karnataka,Bengaluru,12.97,77.59,920,24.0,3.5,110,970,sw,65,12000,75,Southern,Tropical Peninsular
+11,KL,Kerala,Thiruvananthapuram,8.52,76.94,10,27.5,1.8,100,1800,wc,78,4500,55,Southern,Tropical Coastal
+12,MP,Madhya Pradesh,Bhopal,23.26,77.41,527,25.5,9.0,145,1150,sw,58,11000,115,Western,Central Plateau
+13,MH,Maharashtra,Mumbai,19.08,72.88,14,27.5,3.0,130,2400,wc,72,25000,100,Western,Tropical Coastal
+14,MN,Manipur,Imphal,24.82,93.95,790,21.0,6.5,200,1400,ne,75,250,50,North-Eastern,NE Humid
+15,ML,Meghalaya,Shillong,25.57,91.88,1525,17.0,5.5,195,2400,ne,80,400,45,North-Eastern,NE Humid
+16,MZ,Mizoram,Aizawl,23.73,92.72,1132,20.0,5.0,195,2100,ne,80,150,40,North-Eastern,NE Humid
+17,NL,Nagaland,Kohima,25.67,94.11,1444,18.5,6.0,200,1900,ne,78,200,40,North-Eastern,NE Humid
+18,OD,Odisha,Bhubaneswar,20.3,85.82,45,27.5,5.5,140,1500,sw,72,6000,90,Eastern,Tropical Coastal
+19,PB,Punjab,Ludhiana,30.9,75.86,244,24.0,11.0,165,700,sw,58,10000,170,Northern,Composite Plains
+20,RJ,Rajasthan,Jaipur,26.91,75.79,431,25.5,9.5,150,650,sw,48,14000,150,Northern,Hot Arid/Semi-arid
+21,SK,Sikkim,Gangtok,27.33,88.61,1650,15.5,6.0,190,3400,ne,80,120,35,North-Eastern,Himalayan
+22,TN,Tamil Nadu,Chennai,13.08,80.27,6,29.0,4.0,140,1400,tn,74,15000,85,Southern,Tropical Coastal
+23,TS,Telangana,Hyderabad,17.38,78.49,542,27.0,6.0,130,800,sw,60,11000,100,Southern,Tropical Peninsular
+24,TR,Tripura,Agartala,23.83,91.28,13,25.5,5.0,190,2100,ne,80,350,80,North-Eastern,NE Humid
+25,UP,Uttar Pradesh,Lucknow,26.85,80.95,123,25.5,10.0,155,1000,sw,62,20000,190,Northern,Composite Plains
+26,UK,Uttarakhand,Dehradun,30.32,78.03,640,21.5,8.5,170,2000,nw,65,2500,110,Northern,Himalayan
+27,WB,West Bengal,Kolkata,22.57,88.36,9,27.0,5.0,135,1800,sw,76,8000,120,Eastern,Tropical Coastal
+28,DL,Delhi,New Delhi,28.61,77.21,216,25.5,11.0,160,700,sw,55,6500,200,Northern,Composite Plains
+29,JK,Jammu & Kashmir,Srinagar,34.08,74.8,1585,13.0,11.0,190,700,wd,62,2500,80,Northern,Himalayan
+30,LA,Ladakh,Leh,34.16,77.58,3500,6.0,13.0,195,100,wd,35,100,30,Northern,Himalayan
+31,CH,Chandigarh,Chandigarh,30.73,76.78,321,24.0,11.0,165,1100,sw,58,300,130,Northern,Composite Plains
+32,PY,Puducherry,Puducherry,11.93,79.83,3,28.5,3.5,140,1200,tn,76,400,60,Southern,Tropical Coastal
+33,AN,Andaman & Nicobar Islands,Port Blair,11.62,92.73,16,27.0,1.5,115,3100,isl,82,50,25,Islands,Tropical Coastal
+34,LD,Lakshadweep,Kavaratti,10.57,72.64,2,28.0,1.5,110,1600,wc,78,10,25,Islands,Tropical Coastal
+35,DD,Dadra & Nagar Haveli and Daman & Diu,Daman,20.4,72.83,10,27.5,3.5,130,2000,wc,72,900,80,Western,Tropical Coastal
